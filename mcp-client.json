@@ -1,0 +1,17 @@
+{
+  "client_id": "https://raw.githubusercontent.com/adamalix/ga-cimd-host/main/mcp-client.json",
+  "client_name": "GA Interview MCP Client",
+  "description": "Local MCP client for the GA interview OAuth resource server proof of concept",
+  "application_type": "native",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "redirect_uris": [
+    "http://127.0.0.1:5174/oauth/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "response_types": [
+    "code"
+  ]
+}
